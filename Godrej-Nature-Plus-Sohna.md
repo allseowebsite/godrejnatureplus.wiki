@@ -2,7 +2,7 @@ Pre Launch offer Call 8860956846
 
 
 
-Godrej Nature Plus
+[Godrej Nature Plus](http://godrejnaturesplussohna.in/)
 
 
 As we probably  aware, Godrej is transforming numerous a fruitless land into a historic point. The Finest in land plan and development, Godrej Properties is additionally the main designer and developer in the nation. Positioned among the best land organizations, this land praises the astonishing achievement of their private tasks in Greater Noida and Gurgaon, Godrej New Project in Sector 33, Sohna does not come as a shock.
@@ -43,13 +43,13 @@ Over the most recent 3 years, Godrej Properties has gotten more than 200 honors 
 
 
 
-At Godrej Nature Plus Sohna Each unit will be an exemplary case of a developer skill in the development field. Satisfactory regular light and ventilation will improve on account of the weighty design. The creatively composed and inventively arranged Godrej Nature Plus Sohna New Project Sohna has each one of those components, which can make an incredible blend of happy with living, polished way of life with cutting edge comforts and extraordinary offices giving another approach to life.
+At [Godrej Nature Plus Sohna](http://godrejnaturesplussohna.in/) Each unit will be an exemplary case of a developer skill in the development field. Satisfactory regular light and ventilation will improve on account of the weighty design. The creatively composed and inventively arranged Godrej Nature Plus Sohna New Project Sohna has each one of those components, which can make an incredible blend of happy with living, polished way of life with cutting edge comforts and extraordinary offices giving another approach to life.
 
 
 
 More New project 
 
-Godrej Nature Plus
+[Godrej nature Plus](http://godrejsohnasector33.newproject-launch.in/)
 
 Godrej Active Keshav nagar
 
